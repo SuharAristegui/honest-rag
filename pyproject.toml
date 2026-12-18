@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "honest-rag"
+version = "0.1.0"
+description = "Question answering over your own documents that cites its sources and says when it doesn't know"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Suhar Aristegui" }]
+dependencies = ["huggingface_hub", "numpy", "onnxruntime", "pypdf", "scipy", "tokenizers"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40"]
+dev = ["matplotlib", "pytest", "ruff"]
+
+[project.scripts]
+honest-rag = "honest_rag.cli:main"
+
+[tool.setuptools.package-data]
+honest_rag = ["threshold.json"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

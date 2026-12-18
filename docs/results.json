@@ -1,0 +1,85 @@
+{
+  "questions": {
+    "answerable": 600,
+    "missing article": 400,
+    "trick": 300
+  },
+  "search": {
+    "Keywords (BM25)": {
+      "right passage first": 0.785,
+      "interval": [
+        0.752,
+        0.817
+      ],
+      "right passage in top 4": 0.913,
+      "MRR": 0.847
+    },
+    "Vectors (BGE)": {
+      "right passage first": 0.69,
+      "interval": [
+        0.652,
+        0.727
+      ],
+      "right passage in top 4": 0.87,
+      "MRR": 0.775
+    },
+    "Both, merged": {
+      "right passage first": 0.79,
+      "interval": [
+        0.758,
+        0.823
+      ],
+      "right passage in top 4": 0.93,
+      "MRR": 0.857
+    },
+    "Both + reranker": {
+      "right passage first": 0.88,
+      "interval": [
+        0.853,
+        0.905
+      ],
+      "right passage in top 4": 0.957,
+      "MRR": 0.919
+    }
+  },
+  "refusal": {
+    "Keywords (BM25)": {
+      "threshold": 17.44,
+      "AUROC": 0.886,
+      "answers answerable questions": 0.763,
+      "refuses missing articles": 0.848,
+      "refuses trick questions": 0.3
+    },
+    "Vectors (BGE)": {
+      "threshold": 0.694,
+      "AUROC": 0.89,
+      "answers answerable questions": 0.768,
+      "refuses missing articles": 0.855,
+      "refuses trick questions": 0.437
+    },
+    "Reranker": {
+      "threshold": 1.041,
+      "AUROC": 0.957,
+      "answers answerable questions": 0.882,
+      "refuses missing articles": 0.9,
+      "refuses trick questions": 0.217
+    }
+  },
+  "outcome for answerable questions": {
+    "answered, right passage among the sources": 0.863,
+    "answered, right passage not among the sources": 0.018,
+    "refused": 0.118
+  },
+  "median milliseconds": {
+    "keywords": 0,
+    "vectors": 20,
+    "reranker": 1526
+  },
+  "quotes": {
+    "answered questions": 529,
+    "quoted sentence contains the answer": 0.837,
+    "longest sentence contains the answer (baseline)": 0.395,
+    "passage contains the answer": 0.941,
+    "sentences per passage": 5.2
+  }
+}

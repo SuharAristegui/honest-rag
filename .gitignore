@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.honest_rag/
+# Downloaded by eval/benchmark.py (SQuAD 2.0, CC BY-SA 4.0)
+data/
